@@ -1,0 +1,1 @@
+Unit tests, Asynchronous tests,  Snapshot testing, Code Coverage
